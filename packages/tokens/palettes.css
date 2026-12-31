@@ -1,0 +1,33 @@
+/* Gerado por scripts/build-tokens.mjs. Não editar. */
+:root,
+[data-palette='navy-gold'] {
+  color-scheme: dark;
+  --bg: #0A1428;
+  --surface: #161F31;
+  --surface-2: #222A3A;
+  --border: #39404D;
+  --control: #8B8C8D;
+  --text: #F5EFE0;
+  --muted: #AAA9A5;
+  --accent: #D4AF37;
+  --on-accent: #0A1428;
+  --success: #4ADE9C;
+  --warning: #FBBF4B;
+  --danger: #FF8A80;
+}
+
+[data-palette='ice-gold'] {
+  color-scheme: light;
+  --bg: #F4F6FA;
+  --surface: #EBEDF2;
+  --surface-2: #E1E4E9;
+  --border: #C5C9D0;
+  --control: #737A87;
+  --text: #0A1428;
+  --muted: #474F5F;
+  --accent: #80610F;
+  --on-accent: #FFFFFF;
+  --success: #0A6343;
+  --warning: #7A4B00;
+  --danger: #A3172A;
+}

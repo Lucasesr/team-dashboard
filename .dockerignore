@@ -1,0 +1,14 @@
+.git
+**/node_modules
+**/vendor
+**/dist
+**/dist-web
+**/dist-http
+**/.data
+**/.data-test
+**/test-results
+**/playwright-report
+**/.env
+**/.env.*
+!**/.env.example
+**/*.log

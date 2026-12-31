@@ -1,0 +1,857 @@
+{
+  "currentWeek": "2026-12-21",
+  "members": [
+    {
+      "id": "mem_001",
+      "name": "Ana Prado",
+      "role": "backend",
+      "level": "senior",
+      "weeklyHours": 40
+    },
+    {
+      "id": "mem_002",
+      "name": "Bruno Leal",
+      "role": "frontend",
+      "level": "mid",
+      "weeklyHours": 40
+    },
+    {
+      "id": "mem_003",
+      "name": "Carla Nunes",
+      "role": "mobile",
+      "level": "mid",
+      "weeklyHours": 40
+    },
+    {
+      "id": "mem_004",
+      "name": "Diego Rocha",
+      "role": "backend",
+      "level": "junior",
+      "weeklyHours": 30
+    },
+    {
+      "id": "mem_005",
+      "name": "Elisa Moura",
+      "role": "qa",
+      "level": "senior",
+      "weeklyHours": 40
+    },
+    {
+      "id": "mem_006",
+      "name": "Fábio Teles",
+      "role": "frontend",
+      "level": "senior",
+      "weeklyHours": 40
+    },
+    {
+      "id": "mem_007",
+      "name": "Gabi Torres",
+      "role": "design",
+      "level": "mid",
+      "weeklyHours": 32
+    }
+  ],
+  "projects": [
+    {
+      "id": "prj_001",
+      "name": "Portal do cliente",
+      "status": "on_track"
+    },
+    {
+      "id": "prj_002",
+      "name": "Integração fiscal",
+      "status": "at_risk"
+    },
+    {
+      "id": "prj_003",
+      "name": "App de campo",
+      "status": "on_track"
+    },
+    {
+      "id": "prj_004",
+      "name": "Migração do legado",
+      "status": "late"
+    }
+  ],
+  "delivery": [
+    {
+      "weekStart": "2026-06-29",
+      "itemsDone": 7,
+      "leadTimeDaysMedian": 7.7,
+      "deployments": 2,
+      "changeFailureRate": 0.28
+    },
+    {
+      "weekStart": "2026-07-06",
+      "itemsDone": 9,
+      "leadTimeDaysMedian": 7.4,
+      "deployments": 4,
+      "changeFailureRate": 0.21
+    },
+    {
+      "weekStart": "2026-07-13",
+      "itemsDone": 11,
+      "leadTimeDaysMedian": 8.2,
+      "deployments": 3,
+      "changeFailureRate": 0.23
+    },
+    {
+      "weekStart": "2026-07-20",
+      "itemsDone": 8,
+      "leadTimeDaysMedian": 7.5,
+      "deployments": 3,
+      "changeFailureRate": 0.23
+    },
+    {
+      "weekStart": "2026-07-27",
+      "itemsDone": 12,
+      "leadTimeDaysMedian": 7.7,
+      "deployments": 4,
+      "changeFailureRate": 0.25
+    },
+    {
+      "weekStart": "2026-08-03",
+      "itemsDone": 11,
+      "leadTimeDaysMedian": 7.5,
+      "deployments": 3,
+      "changeFailureRate": 0.23
+    },
+    {
+      "weekStart": "2026-08-10",
+      "itemsDone": 13,
+      "leadTimeDaysMedian": 7,
+      "deployments": 5,
+      "changeFailureRate": 0.21
+    },
+    {
+      "weekStart": "2026-08-17",
+      "itemsDone": 12,
+      "leadTimeDaysMedian": 7,
+      "deployments": 7,
+      "changeFailureRate": 0.22
+    },
+    {
+      "weekStart": "2026-08-24",
+      "itemsDone": 10,
+      "leadTimeDaysMedian": 7,
+      "deployments": 6,
+      "changeFailureRate": 0.15
+    },
+    {
+      "weekStart": "2026-08-31",
+      "itemsDone": 13,
+      "leadTimeDaysMedian": 6.6,
+      "deployments": 5,
+      "changeFailureRate": 0.15
+    },
+    {
+      "weekStart": "2026-09-07",
+      "itemsDone": 13,
+      "leadTimeDaysMedian": 7.4,
+      "deployments": 5,
+      "changeFailureRate": 0.15
+    },
+    {
+      "weekStart": "2026-09-14",
+      "itemsDone": 11,
+      "leadTimeDaysMedian": 7,
+      "deployments": 5,
+      "changeFailureRate": 0.21
+    },
+    {
+      "weekStart": "2026-09-21",
+      "itemsDone": 11,
+      "leadTimeDaysMedian": 6.1,
+      "deployments": 8,
+      "changeFailureRate": 0.19
+    },
+    {
+      "weekStart": "2026-09-28",
+      "itemsDone": 15,
+      "leadTimeDaysMedian": 6.3,
+      "deployments": 8,
+      "changeFailureRate": 0.16
+    },
+    {
+      "weekStart": "2026-10-05",
+      "itemsDone": 12,
+      "leadTimeDaysMedian": 5.3,
+      "deployments": 8,
+      "changeFailureRate": 0.13
+    },
+    {
+      "weekStart": "2026-10-12",
+      "itemsDone": 13,
+      "leadTimeDaysMedian": 6.5,
+      "deployments": 6,
+      "changeFailureRate": 0.18
+    },
+    {
+      "weekStart": "2026-10-19",
+      "itemsDone": 12,
+      "leadTimeDaysMedian": 4.9,
+      "deployments": 9,
+      "changeFailureRate": 0.16
+    },
+    {
+      "weekStart": "2026-10-26",
+      "itemsDone": 14,
+      "leadTimeDaysMedian": 4.7,
+      "deployments": 10,
+      "changeFailureRate": 0.13
+    },
+    {
+      "weekStart": "2026-11-02",
+      "itemsDone": 16,
+      "leadTimeDaysMedian": 4.6,
+      "deployments": 10,
+      "changeFailureRate": 0.14
+    },
+    {
+      "weekStart": "2026-11-09",
+      "itemsDone": 13,
+      "leadTimeDaysMedian": 5.8,
+      "deployments": 10,
+      "changeFailureRate": 0.13
+    },
+    {
+      "weekStart": "2026-11-16",
+      "itemsDone": 17,
+      "leadTimeDaysMedian": 4.6,
+      "deployments": 9,
+      "changeFailureRate": 0.1
+    },
+    {
+      "weekStart": "2026-11-23",
+      "itemsDone": 17,
+      "leadTimeDaysMedian": 5.3,
+      "deployments": 10,
+      "changeFailureRate": 0.12
+    },
+    {
+      "weekStart": "2026-11-30",
+      "itemsDone": 15,
+      "leadTimeDaysMedian": 5.4,
+      "deployments": 9,
+      "changeFailureRate": 0.12
+    },
+    {
+      "weekStart": "2026-12-07",
+      "itemsDone": 15,
+      "leadTimeDaysMedian": 4.5,
+      "deployments": 11,
+      "changeFailureRate": 0.11
+    },
+    {
+      "weekStart": "2026-12-14",
+      "itemsDone": 14,
+      "leadTimeDaysMedian": 5,
+      "deployments": 10,
+      "changeFailureRate": 0.12
+    },
+    {
+      "weekStart": "2026-12-21",
+      "itemsDone": 17,
+      "leadTimeDaysMedian": 4.2,
+      "deployments": 10,
+      "changeFailureRate": 0.12
+    }
+  ],
+  "capacity": [
+    {
+      "memberId": "mem_001",
+      "weekStart": "2026-12-14",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_004",
+          "hours": 24
+        },
+        {
+          "projectId": "prj_001",
+          "hours": 14
+        }
+      ]
+    },
+    {
+      "memberId": "mem_002",
+      "weekStart": "2026-12-14",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_002",
+          "hours": 13
+        },
+        {
+          "projectId": "prj_001",
+          "hours": 21
+        }
+      ]
+    },
+    {
+      "memberId": "mem_003",
+      "weekStart": "2026-12-14",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_004",
+          "hours": 19
+        },
+        {
+          "projectId": "prj_001",
+          "hours": 19
+        }
+      ]
+    },
+    {
+      "memberId": "mem_004",
+      "weekStart": "2026-12-14",
+      "availableHours": 30,
+      "allocations": [
+        {
+          "projectId": "prj_003",
+          "hours": 19
+        },
+        {
+          "projectId": "prj_004",
+          "hours": 9
+        }
+      ]
+    },
+    {
+      "memberId": "mem_005",
+      "weekStart": "2026-12-14",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_002",
+          "hours": 18
+        },
+        {
+          "projectId": "prj_001",
+          "hours": 17
+        }
+      ]
+    },
+    {
+      "memberId": "mem_006",
+      "weekStart": "2026-12-14",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_001",
+          "hours": 21
+        },
+        {
+          "projectId": "prj_002",
+          "hours": 13
+        }
+      ]
+    },
+    {
+      "memberId": "mem_007",
+      "weekStart": "2026-12-14",
+      "availableHours": 32,
+      "allocations": [
+        {
+          "projectId": "prj_002",
+          "hours": 16
+        },
+        {
+          "projectId": "prj_004",
+          "hours": 15
+        }
+      ]
+    },
+    {
+      "memberId": "mem_001",
+      "weekStart": "2026-12-21",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_001",
+          "hours": 14
+        },
+        {
+          "projectId": "prj_003",
+          "hours": 34
+        }
+      ]
+    },
+    {
+      "memberId": "mem_002",
+      "weekStart": "2026-12-21",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_003",
+          "hours": 24
+        },
+        {
+          "projectId": "prj_002",
+          "hours": 16
+        }
+      ]
+    },
+    {
+      "memberId": "mem_003",
+      "weekStart": "2026-12-21",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_002",
+          "hours": 23
+        },
+        {
+          "projectId": "prj_004",
+          "hours": 15
+        }
+      ]
+    },
+    {
+      "memberId": "mem_004",
+      "weekStart": "2026-12-21",
+      "availableHours": 0,
+      "allocations": []
+    },
+    {
+      "memberId": "mem_005",
+      "weekStart": "2026-12-21",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_003",
+          "hours": 13
+        },
+        {
+          "projectId": "prj_002",
+          "hours": 24
+        }
+      ]
+    },
+    {
+      "memberId": "mem_006",
+      "weekStart": "2026-12-21",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_002",
+          "hours": 22
+        },
+        {
+          "projectId": "prj_001",
+          "hours": 15
+        }
+      ]
+    },
+    {
+      "memberId": "mem_007",
+      "weekStart": "2026-12-21",
+      "availableHours": 32,
+      "allocations": [
+        {
+          "projectId": "prj_002",
+          "hours": 13
+        },
+        {
+          "projectId": "prj_003",
+          "hours": 17
+        }
+      ]
+    },
+    {
+      "memberId": "mem_001",
+      "weekStart": "2026-12-28",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_002",
+          "hours": 21
+        },
+        {
+          "projectId": "prj_004",
+          "hours": 14
+        }
+      ]
+    },
+    {
+      "memberId": "mem_002",
+      "weekStart": "2026-12-28",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_002",
+          "hours": 14
+        },
+        {
+          "projectId": "prj_001",
+          "hours": 22
+        }
+      ]
+    },
+    {
+      "memberId": "mem_003",
+      "weekStart": "2026-12-28",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_004",
+          "hours": 13
+        },
+        {
+          "projectId": "prj_002",
+          "hours": 21
+        }
+      ]
+    },
+    {
+      "memberId": "mem_004",
+      "weekStart": "2026-12-28",
+      "availableHours": 30,
+      "allocations": [
+        {
+          "projectId": "prj_004",
+          "hours": 16
+        },
+        {
+          "projectId": "prj_001",
+          "hours": 9
+        }
+      ]
+    },
+    {
+      "memberId": "mem_005",
+      "weekStart": "2026-12-28",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_004",
+          "hours": 18
+        },
+        {
+          "projectId": "prj_003",
+          "hours": 22
+        }
+      ]
+    },
+    {
+      "memberId": "mem_006",
+      "weekStart": "2026-12-28",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_001",
+          "hours": 22
+        },
+        {
+          "projectId": "prj_003",
+          "hours": 15
+        }
+      ]
+    },
+    {
+      "memberId": "mem_007",
+      "weekStart": "2026-12-28",
+      "availableHours": 32,
+      "allocations": [
+        {
+          "projectId": "prj_002",
+          "hours": 23
+        },
+        {
+          "projectId": "prj_004",
+          "hours": 4
+        }
+      ]
+    },
+    {
+      "memberId": "mem_001",
+      "weekStart": "2027-01-04",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_002",
+          "hours": 21
+        },
+        {
+          "projectId": "prj_003",
+          "hours": 14
+        }
+      ]
+    },
+    {
+      "memberId": "mem_002",
+      "weekStart": "2027-01-04",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_001",
+          "hours": 16
+        },
+        {
+          "projectId": "prj_002",
+          "hours": 21
+        }
+      ]
+    },
+    {
+      "memberId": "mem_003",
+      "weekStart": "2027-01-04",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_001",
+          "hours": 21
+        },
+        {
+          "projectId": "prj_003",
+          "hours": 13
+        }
+      ]
+    },
+    {
+      "memberId": "mem_004",
+      "weekStart": "2027-01-04",
+      "availableHours": 30,
+      "allocations": [
+        {
+          "projectId": "prj_004",
+          "hours": 22
+        },
+        {
+          "projectId": "prj_003",
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "memberId": "mem_005",
+      "weekStart": "2027-01-04",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_003",
+          "hours": 13
+        },
+        {
+          "projectId": "prj_004",
+          "hours": 23
+        }
+      ]
+    },
+    {
+      "memberId": "mem_006",
+      "weekStart": "2027-01-04",
+      "availableHours": 40,
+      "allocations": [
+        {
+          "projectId": "prj_003",
+          "hours": 20
+        },
+        {
+          "projectId": "prj_001",
+          "hours": 18
+        }
+      ]
+    },
+    {
+      "memberId": "mem_007",
+      "weekStart": "2027-01-04",
+      "availableHours": 32,
+      "allocations": [
+        {
+          "projectId": "prj_004",
+          "hours": 20
+        },
+        {
+          "projectId": "prj_002",
+          "hours": 8
+        }
+      ]
+    }
+  ],
+  "oneOnOnes": [
+    {
+      "id": "ooo_001",
+      "memberId": "mem_001",
+      "date": "2026-12-20",
+      "notes": "Quer participar mais das decisões de arquitetura.",
+      "actionItems": [
+        {
+          "id": "act_001",
+          "text": "Conduzir a próxima revisão de arquitetura",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "ooo_003",
+      "memberId": "mem_002",
+      "date": "2026-12-19",
+      "notes": "Sente falta de contexto de negócio nas tarefas.",
+      "actionItems": [
+        {
+          "id": "act_003",
+          "text": "Convidar para a reunião quinzenal com o cliente",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "ooo_005",
+      "memberId": "mem_003",
+      "date": "2026-12-18",
+      "notes": "Bom ritmo no projeto; combinamos foco em testes.",
+      "actionItems": [
+        {
+          "id": "act_005",
+          "text": "Montar um guia curto de testes",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "ooo_007",
+      "memberId": "mem_004",
+      "date": "2026-12-17",
+      "notes": "Carga alta nas últimas semanas.",
+      "actionItems": [
+        {
+          "id": "act_007",
+          "text": "Rever a distribuição de tarefas da próxima semana",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "ooo_009",
+      "memberId": "mem_005",
+      "date": "2026-12-16",
+      "notes": "Quer participar mais das decisões de arquitetura.",
+      "actionItems": [
+        {
+          "id": "act_009",
+          "text": "Conduzir a próxima revisão de arquitetura",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "ooo_011",
+      "memberId": "mem_006",
+      "date": "2026-12-15",
+      "notes": "Sente falta de contexto de negócio nas tarefas.",
+      "actionItems": [
+        {
+          "id": "act_011",
+          "text": "Convidar para a reunião quinzenal com o cliente",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "ooo_013",
+      "memberId": "mem_007",
+      "date": "2026-12-14",
+      "notes": "Bom ritmo no projeto; combinamos foco em testes.",
+      "actionItems": [
+        {
+          "id": "act_013",
+          "text": "Montar um guia curto de testes",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "ooo_002",
+      "memberId": "mem_001",
+      "date": "2026-12-06",
+      "notes": "Sente falta de contexto de negócio nas tarefas.",
+      "actionItems": [
+        {
+          "id": "act_002",
+          "text": "Convidar para a reunião quinzenal com o cliente",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "ooo_004",
+      "memberId": "mem_002",
+      "date": "2026-12-05",
+      "notes": "Bom ritmo no projeto; combinamos foco em testes.",
+      "actionItems": [
+        {
+          "id": "act_004",
+          "text": "Montar um guia curto de testes",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "ooo_006",
+      "memberId": "mem_003",
+      "date": "2026-12-04",
+      "notes": "Carga alta nas últimas semanas.",
+      "actionItems": [
+        {
+          "id": "act_006",
+          "text": "Rever a distribuição de tarefas da próxima semana",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "ooo_008",
+      "memberId": "mem_004",
+      "date": "2026-12-03",
+      "notes": "Quer participar mais das decisões de arquitetura.",
+      "actionItems": [
+        {
+          "id": "act_008",
+          "text": "Conduzir a próxima revisão de arquitetura",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "ooo_010",
+      "memberId": "mem_005",
+      "date": "2026-12-02",
+      "notes": "Sente falta de contexto de negócio nas tarefas.",
+      "actionItems": [
+        {
+          "id": "act_010",
+          "text": "Convidar para a reunião quinzenal com o cliente",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "ooo_012",
+      "memberId": "mem_006",
+      "date": "2026-12-01",
+      "notes": "Bom ritmo no projeto; combinamos foco em testes.",
+      "actionItems": [
+        {
+          "id": "act_012",
+          "text": "Montar um guia curto de testes",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "ooo_014",
+      "memberId": "mem_007",
+      "date": "2026-11-30",
+      "notes": "Carga alta nas últimas semanas.",
+      "actionItems": [
+        {
+          "id": "act_014",
+          "text": "Rever a distribuição de tarefas da próxima semana",
+          "done": true
+        }
+      ]
+    }
+  ]
+}

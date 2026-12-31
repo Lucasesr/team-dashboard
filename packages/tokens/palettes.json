@@ -1,0 +1,51 @@
+{
+  "default": "navy-gold",
+  "palettes": [
+    {
+      "id": "navy-gold",
+      "mode": "dark",
+      "name": {
+        "pt": "Escuro",
+        "en": "Dark",
+        "es": "Oscuro"
+      },
+      "colors": {
+        "bg": "#0A1428",
+        "surface": "#161F31",
+        "surface2": "#222A3A",
+        "border": "#39404D",
+        "control": "#8B8C8D",
+        "text": "#F5EFE0",
+        "muted": "#AAA9A5",
+        "accent": "#D4AF37",
+        "onAccent": "#0A1428",
+        "success": "#4ADE9C",
+        "warning": "#FBBF4B",
+        "danger": "#FF8A80"
+      }
+    },
+    {
+      "id": "ice-gold",
+      "mode": "light",
+      "name": {
+        "pt": "Claro",
+        "en": "Light",
+        "es": "Claro"
+      },
+      "colors": {
+        "bg": "#F4F6FA",
+        "surface": "#EBEDF2",
+        "surface2": "#E1E4E9",
+        "border": "#C5C9D0",
+        "control": "#737A87",
+        "text": "#0A1428",
+        "muted": "#474F5F",
+        "accent": "#80610F",
+        "onAccent": "#FFFFFF",
+        "success": "#0A6343",
+        "warning": "#7A4B00",
+        "danger": "#A3172A"
+      }
+    }
+  ]
+}

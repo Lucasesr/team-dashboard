@@ -1,0 +1,44 @@
+name: portfolio-team
+
+services:
+  mongo:
+    image: mongo:7
+    user: "999:999"
+    # Senhas só de demonstração. A API entra com um usuário que só enxerga o próprio banco.
+    environment: { MONGO_INITDB_ROOT_USERNAME: root, MONGO_INITDB_ROOT_PASSWORD: root-demo-only }
+    ports:
+      - "127.0.0.1:4732:27017"
+    volumes:
+      - team-mongo:/data/db
+      - ./db/init-user.js:/docker-entrypoint-initdb.d/init-user.js:ro
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build: ./api
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    depends_on:
+      mongo:
+        condition: service_healthy
+    environment:
+      MONGO_URL: mongodb://team:team-demo-only@mongo:27017/team_dashboard
+      MONGO_DB: team_dashboard
+      HOST: 0.0.0.0
+      PORT: "4730"
+      FIXTURE_FILE: /fixtures/team-dashboard.json
+    volumes:
+      - ./contracts/fixtures:/fixtures:ro
+    ports:
+      - "127.0.0.1:4730:4730"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4730/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  team-mongo:
