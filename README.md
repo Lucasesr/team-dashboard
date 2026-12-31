@@ -1,8 +1,8 @@
 # Painel do time (demonstração)
 
-> **Código para consulta.** © Lucas Eduardo. Todos os direitos reservados: não há licença para copiar, modificar ou reutilizar. Bibliotecas e fontes de terceiros seguem as próprias licenças.
+> **Código para avaliação.** Pode ser lido e executado localmente, só para avaliar o trabalho do autor. Não é permitido usar em outros projetos, distribuir ou vender. Veja [LICENSE](LICENSE).
 >
-> _Source available for reading only. All rights reserved._
+> _Source available for evaluation only: you may read it and run it locally. See [LICENSE](LICENSE)._
 
 **Demonstração no ar:** https://lucaseduardo.com/demos/team-dashboard/ · **Portfólio:** https://lucaseduardo.com
 
